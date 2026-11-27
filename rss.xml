@@ -5,14 +5,35 @@
   <link>https://edefterotomasyon.com.tr/blog.html</link>
   <description>Mali müşavirler için e-defter mevzuatı, ikincil saklama ve otomasyon rehberi.</description>
   <language>tr-tr</language>
-  <lastBuildDate>Fri, 27 Nov 2026 14:04:11 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 27 Nov 2026 14:26:33 GMT</lastBuildDate>
   <atom:link href="https://edefterotomasyon.com.tr/rss.xml" rel="self" type="application/rss+xml" />
   <item>
-    <title><![CDATA[2026 KDV Beyannamesi Vergilendirme Dönemleri ve E-Defter Entegrasyonu]]></title>
+    <title><![CDATA[6183 Vergi Borcu Tecil ve Taksitlendirme Şartları (2026)]]></title>
+    <link>https://edefterotomasyon.com.tr/blog/6183-vergi-borcu-tecil-taksitlendirme-sartlari-2026/</link>
+    <guid>https://edefterotomasyon.com.tr/blog/6183-vergi-borcu-tecil-taksitlendirme-sartlari-2026/</guid>
+    <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+    <description><![CDATA[6183 sayılı Kanun Madde 48 kapsamında 2026 vergi borcu tecil faizi oranı (%39 / %29), 10 milyon TL teminat sınırı ve taksit ödeme planı hesaplama rehberi.]]></description>
+  </item>
+  <item>
+    <title><![CDATA[e-Defter Berat Kontrolü: GIB-KB ve GIB-YB Eksikliği Tespiti]]></title>
+    <link>https://edefterotomasyon.com.tr/blog/e-defter-kb-yb-berat-kontrolu-nasil-yapilir/</link>
+    <guid>https://edefterotomasyon.com.tr/blog/e-defter-kb-yb-berat-kontrolu-nasil-yapilir/</guid>
+    <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+    <description><![CDATA[Yüzlerce şirketin e-defter klasöründe GIB-KB ve GIB-YB berat dosyalarının eksik kalıp kalmadığını tek tıkla nasıl tespit edersiniz? Pratik kontrol rehberi.]]></description>
+  </item>
+  <item>
+    <title><![CDATA[Mükelleflere e-Defter ve Beratları Otomatik Mail Gönderme]]></title>
+    <link>https://edefterotomasyon.com.tr/blog/mukelleflere-e-defter-otomatik-mail-gonderme-rehberi/</link>
+    <guid>https://edefterotomasyon.com.tr/blog/mukelleflere-e-defter-otomatik-mail-gonderme-rehberi/</guid>
+    <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
+    <description><![CDATA[GİB onaylı e-defter ve berat dosyalarını ZIP paketleyip müşterilere otomatik mail gönderme süreci, Gmail SMTP ayarları ve mükerrer gönderim koruması.]]></description>
+  </item>
+  <item>
+    <title><![CDATA[2026 KDV Beyannamesi ve e-Defter Otomasyon Rehberi]]></title>
     <link>https://edefterotomasyon.com.tr/blog/2026-kdv-beyannamesi-vergilendirme-donemleri-ve-e-defter-entegrasyonu/</link>
     <guid>https://edefterotomasyon.com.tr/blog/2026-kdv-beyannamesi-vergilendirme-donemleri-ve-e-defter-entegrasyonu/</guid>
-    <pubDate>Fri, 27 Nov 2026 00:00:00 GMT</pubDate>
-    <description><![CDATA[KDV Beyannamesi verilme süreleri ve vergilendirme dönemlerinde yapılan son değişiklikler mali müşavirler için büyük önem taşımaktadır. Gelir İdaresi Başkan...]]></description>
+    <pubDate>Wed, 05 Aug 2026 00:00:00 GMT</pubDate>
+    <description><![CDATA[KDV beyannamesi dönemleri, yevmiye-beyanname matrah kontrolü ve 2026 e-defter berat yükleme otomasyonu ile muhasebe süreçlerinizi hatasız yönetin.]]></description>
   </item>
   <item>
     <title><![CDATA[7582 Sayılı Kanun Varlık Barışı Nedir? e-Defter Kayıt ve Fon Hesabı Rehberi]]></title>
@@ -29,11 +50,11 @@
     <description><![CDATA[2026 yılında e-defter berat yükleme süreçlerinde dikkat edilmesi gereken en kritik kontrol listesi.]]></description>
   </item>
   <item>
-    <title><![CDATA[E-Defter İkincil Kopya Saklama Zorunluluğu Nedir?]]></title>
+    <title><![CDATA[e-Defter Saklama Zorunluluğu Kimde? Sorumluluk ve Devir Rehberi]]></title>
     <link>https://edefterotomasyon.com.tr/blog/e-defter-ikincil-kopya-saklama-zorunlulugu-nedir/</link>
     <guid>https://edefterotomasyon.com.tr/blog/e-defter-ikincil-kopya-saklama-zorunlulugu-nedir/</guid>
     <pubDate>Tue, 07 Jul 2026 00:00:00 GMT</pubDate>
-    <description><![CDATA[Gelir İdaresi Başkanlığı'nın (GİB) e-defter ikincil kopya saklama zorunluluğu mevzuatı, cezai yaptırımları ve dikkat edilmesi gereken önemli detaylar.]]></description>
+    <description><![CDATA[e-Defter saklama zorunluluğu mükellefte midir, mali müşavirde mi? Yasal sorumluluk, ikincil kopya ve müşteriye mail ile belgeli sorumluluk devri rehberi.]]></description>
   </item>
   <item>
     <title><![CDATA[Mali Müşavir Ofislerinde Zaman Yönetimi ve Otomasyonun Önemi]]></title>
